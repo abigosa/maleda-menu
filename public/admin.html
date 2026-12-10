@@ -21,7 +21,7 @@ button{width:100%;margin-top:10px;padding:14px;border:0;border-radius:12px;backg
   <div id="login"><p>Enter the staff PIN to mark dishes as sold out.</p><input type="password" id="pin" inputmode="numeric" placeholder="PIN"><button id="go">Open</button><p id="lmsg"></p></div>
   <div id="panel" hidden><p class="st">Green = available. Grey = sold out. Changes are saved instantly for every customer.</p><div id="list"></div><p id="msg"></p></div>
 </main>
-<script src="menu.js"></script>
+<script src="menu.js" charset="utf-8"></script>
 <script>
 var pin="",out={};
 function save(){var m=document.getElementById("msg");m.textContent="Saving…";
