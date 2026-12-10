@@ -2,7 +2,8 @@
   "use strict";
   var M = window.MALEDA;
   var T = {
-    en: { h1: "Taste", h2: "Ethiopia", h3: "at Maleda", lead: "Real Ethiopian food, made fresh every morning in Kilimani. Order from your table in three taps.", s1: "Pick your dishes", s2: "Send the order on WhatsApp", s3: "Pay cash or M-Pesa", cta: "See the menu", picksEyebrow: "Chef's picks", picksTitle: "House favourites", cravEyebrow: "Categories", cravTitle: "What are you craving?", menuEyebrow: "Full menu", menuTitle: "Pick your plate", visitTitle: "Come say selam", map: "Open map", items: "items", sticker: "ORDER ON WHATSAPP • SCAN • EAT • ",
+    en: { instTitle: "Get the Maleda app", instText: "Add Maleda to your home screen to order in one tap next time. No app store needed.", instIos: "Tap {s} <b>Share</b>, then <b>Add to Home Screen</b>.", instBtn: "Install", instOk: "Got it", instLater: "Not now", getApp: "📲 Install the Maleda app", instDone: "Maleda added to your home screen",
+      h1: "Taste", h2: "Ethiopia", h3: "at Maleda", lead: "Real Ethiopian food, made fresh every morning in Kilimani. Order from your table in three taps.", s1: "Pick your dishes", s2: "Send the order on WhatsApp", s3: "Pay cash or M-Pesa", cta: "See the menu", picksEyebrow: "Chef's picks", picksTitle: "House favourites", cravEyebrow: "Categories", cravTitle: "What are you craving?", menuEyebrow: "Full menu", menuTitle: "Pick your plate", visitTitle: "Come say selam", map: "Open map", items: "items", sticker: "ORDER ON WHATSAPP • SCAN • EAT • ",
       location: "Kilimani · B-Arcade Mall", table: "Table", takeawayPill: "Takeaway & delivery", viewOrder: "View order", yourOrder: "Your order",
       total: "Total", howGet: "How would you like it?", dine: "Dine-in", takeaway: "Takeaway", delivery: "Delivery", tableNo: "Table number",
       name: "Your name", phone: "Phone number", address: "Delivery address", addressPh: "Building, street, apartment, landmark",
@@ -13,7 +14,8 @@
       empty: "Your order is empty.", added: "Added", needType: "Please choose dine-in, takeaway or delivery.", needTable: "Please enter your table number.",
       needName: "Please enter your name.", needPhone: "Please enter your phone number.", needAddr: "Please enter your delivery address.",
       needPay: "Please choose how you'll pay.", footer: "Maleda Ethiopian Café · Kilimani, B-Arcade Mall, Nairobi", sent: "Opening WhatsApp…" },
-    sw: { h1: "Onja", h2: "Ethiopia", h3: "kwa Maleda", lead: "Chakula halisi cha Kiethiopia, kinapikwa kila asubuhi Kilimani. Agiza ukiwa mezani kwa hatua tatu.", s1: "Chagua vyakula", s2: "Tuma oda kwa WhatsApp", s3: "Lipa taslimu au M-Pesa", cta: "Ona menyu", picksEyebrow: "Chaguo la mpishi", picksTitle: "Vipendwa vyetu", cravEyebrow: "Aina", cravTitle: "Unatamani nini?", menuEyebrow: "Menyu kamili", menuTitle: "Chagua sahani", visitTitle: "Karibu Maleda", map: "Fungua ramani", items: "vyakula", sticker: "AGIZA KWA WHATSAPP • SKANI • KULA • ",
+    sw: { instTitle: "Pata app ya Maleda", instText: "Weka Maleda kwenye skrini yako ili kuagiza kwa mguso mmoja. Hakuna haja ya app store.", instIos: "Gusa {s} <b>Share</b>, kisha <b>Add to Home Screen</b>.", instBtn: "Weka", instOk: "Sawa", instLater: "Baadaye", getApp: "📲 Weka app ya Maleda", instDone: "Maleda imewekwa kwenye skrini yako",
+      h1: "Onja", h2: "Ethiopia", h3: "kwa Maleda", lead: "Chakula halisi cha Kiethiopia, kinapikwa kila asubuhi Kilimani. Agiza ukiwa mezani kwa hatua tatu.", s1: "Chagua vyakula", s2: "Tuma oda kwa WhatsApp", s3: "Lipa taslimu au M-Pesa", cta: "Ona menyu", picksEyebrow: "Chaguo la mpishi", picksTitle: "Vipendwa vyetu", cravEyebrow: "Aina", cravTitle: "Unatamani nini?", menuEyebrow: "Menyu kamili", menuTitle: "Chagua sahani", visitTitle: "Karibu Maleda", map: "Fungua ramani", items: "vyakula", sticker: "AGIZA KWA WHATSAPP • SKANI • KULA • ",
       location: "Kilimani · B-Arcade Mall", table: "Meza", takeawayPill: "Chukua & usafirishaji", viewOrder: "Angalia oda", yourOrder: "Oda yako",
       total: "Jumla", howGet: "Ungependa vipi?", dine: "Kula hapa", takeaway: "Chukua", delivery: "Letewa", tableNo: "Namba ya meza",
       name: "Jina lako", phone: "Namba ya simu", address: "Anwani ya kuletewa", addressPh: "Jengo, barabara, nyumba, alama",
@@ -24,7 +26,8 @@
       empty: "Oda yako haina kitu.", added: "Imeongezwa", needType: "Tafadhali chagua kula hapa, chukua au letewa.", needTable: "Tafadhali weka namba ya meza.",
       needName: "Tafadhali weka jina lako.", needPhone: "Tafadhali weka namba ya simu.", needAddr: "Tafadhali weka anwani.",
       needPay: "Tafadhali chagua njia ya malipo.", footer: "Maleda Ethiopian Café · Kilimani, B-Arcade Mall, Nairobi", sent: "Inafungua WhatsApp…" },
-    am: { h1: "የኢትዮጵያ", h2: "ጣዕም", h3: "በማለዳ", lead: "በየማለዳው በኪሊማኒ ትኩስ የሚዘጋጅ እውነተኛ የኢትዮጵያ ምግብ። ከጠረጴዛዎ በሶስት ንክኪ ይዘዙ።", s1: "ምግብዎን ይምረጡ", s2: "ትዕዛዙን በዋትስአፕ ይላኩ", s3: "በጥሬ ገንዘብ ወይም በኤም-ፔሳ ይክፈሉ", cta: "ሜኑውን ይመልከቱ", picksEyebrow: "የሼፍ ምርጫ", picksTitle: "ተወዳጆቻችን", cravEyebrow: "ምድቦች", cravTitle: "ምን ይፈልጋሉ?", menuEyebrow: "ሙሉ ሜኑ", menuTitle: "ሳህንዎን ይምረጡ", visitTitle: "እንኳን ደህና መጡ", map: "ካርታ ይክፈቱ", items: "ምግቦች", sticker: "ORDER ON WHATSAPP • ማለዳ • ",
+    am: { instTitle: "የማለዳ መተግበሪያ", instText: "በሚቀጥለው ጊዜ በአንድ ንክኪ ለማዘዝ ማለዳን በስልክዎ መነሻ ገጽ ላይ ያስቀምጡ።", instIos: "{s} <b>Share</b> ይንኩ፣ ከዚያ <b>Add to Home Screen</b> ይምረጡ።", instBtn: "ጫን", instOk: "እሺ", instLater: "አሁን አይደለም", getApp: "📲 የማለዳ መተግበሪያ ይጫኑ", instDone: "ማለዳ በመነሻ ገጽዎ ላይ ተቀምጧል",
+      h1: "የኢትዮጵያ", h2: "ጣዕም", h3: "በማለዳ", lead: "በየማለዳው በኪሊማኒ ትኩስ የሚዘጋጅ እውነተኛ የኢትዮጵያ ምግብ። ከጠረጴዛዎ በሶስት ንክኪ ይዘዙ።", s1: "ምግብዎን ይምረጡ", s2: "ትዕዛዙን በዋትስአፕ ይላኩ", s3: "በጥሬ ገንዘብ ወይም በኤም-ፔሳ ይክፈሉ", cta: "ሜኑውን ይመልከቱ", picksEyebrow: "የሼፍ ምርጫ", picksTitle: "ተወዳጆቻችን", cravEyebrow: "ምድቦች", cravTitle: "ምን ይፈልጋሉ?", menuEyebrow: "ሙሉ ሜኑ", menuTitle: "ሳህንዎን ይምረጡ", visitTitle: "እንኳን ደህና መጡ", map: "ካርታ ይክፈቱ", items: "ምግቦች", sticker: "ORDER ON WHATSAPP • ማለዳ • ",
       location: "ኪሊማኒ · ቢ-አርኬድ ሞል", table: "ጠረጴዛ", takeawayPill: "ይዞ መሄድ እና ማድረስ", viewOrder: "ትዕዛዝ ይመልከቱ", yourOrder: "የእርስዎ ትዕዛዝ",
       total: "ጠቅላላ", howGet: "እንዴት ይፈልጋሉ?", dine: "እዚሁ", takeaway: "ይዞ መሄድ", delivery: "ማድረስ", tableNo: "የጠረጴዛ ቁጥር",
       name: "ስምዎ", phone: "ስልክ ቁጥር", address: "የማድረሻ አድራሻ", addressPh: "ህንፃ፣ መንገድ፣ ቤት ቁጥር፣ ምልክት",
@@ -41,11 +44,14 @@
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
   var params = new URLSearchParams(location.search);
   var tableParam = (params.get("t") || params.get("table") || "").trim();
-  var mode = /^\d{1,3}$/.test(tableParam) ? "dine" : (tableParam === "takeaway" || tableParam === "delivery" ? tableParam : "");
   var store = {
     get: function (k, d) { try { var v = localStorage.getItem("maleda." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem("maleda." + k, JSON.stringify(v)); } catch (e) {} }
   };
+  // Remember a scanned table for 3 hours, so opening the installed app at the table keeps the table number.
+  if (/^\d{1,3}$/.test(tableParam)) store.set("table", { t: tableParam, at: Date.now() });
+  else if (!tableParam) { var lt = store.get("table", null); if (lt && Date.now() - lt.at < 3 * 3600e3) tableParam = lt.t; }
+  var mode = /^\d{1,3}$/.test(tableParam) ? "dine" : (tableParam === "takeaway" || tableParam === "delivery" ? tableParam : "");
   var lang = store.get("lang", "en"); if (!T[lang]) lang = "en";
   var cart = store.get("cart", {});
   var soldOut = {}, openId = null;
@@ -289,6 +295,37 @@
 
   function renderAll() { renderStatic(); renderPicks(); renderCrave(); renderMenu(); renderCart(); }
   renderAll(); reveal();
+
+  /* ---------- Install as app (PWA) ---------- */
+  var deferred = null;
+  var standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  function canInstall() { return !standalone && (deferred || isIOS); }
+  function instText() { $("#instText").innerHTML = isIOS && !deferred ? t("instIos").replace("{s}", '<span class="ios-share"></span>') : t("instText"); $("#instYes").textContent = isIOS && !deferred ? t("instOk") : t("instBtn"); }
+  function showInstall(force) {
+    if (!canInstall()) return;
+    var snooze = store.get("instSnooze", 0);
+    if (!force && Date.now() < snooze) return;
+    instText(); $("#install").classList.remove("hidden");
+  }
+  function hideInstall(snoozeDays) { $("#install").classList.add("hidden"); if (snoozeDays) store.set("instSnooze", Date.now() + snoozeDays * 864e5); }
+  function refreshGetApp() { $("#getApp").classList.toggle("hidden", !canInstall()); }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; refreshGetApp(); });
+  window.addEventListener("appinstalled", function () { deferred = null; hideInstall(0); refreshGetApp(); toast(t("instDone")); });
+  $("#instYes").addEventListener("click", function () {
+    if (deferred) { deferred.prompt(); deferred.userChoice.then(function (r) { if (r.outcome !== "accepted") hideInstall(3); deferred = null; refreshGetApp(); }); $("#install").classList.add("hidden"); }
+    else hideInstall(7);
+  });
+  $("#instNo").addEventListener("click", function () { hideInstall(3); });
+  $("#getApp").addEventListener("click", function () { showInstall(true); });
+  // Offer it once the guest is engaged: after their first item, or after 20 seconds on the menu.
+  var offered = false;
+  function offer() { if (offered) return; offered = true; setTimeout(function () { if ($("#sheet").classList.contains("hidden")) showInstall(false); }, 900); }
+  setTimeout(offer, 20000);
+  document.addEventListener("click", function (e) { if (e.target.closest("[data-add]")) offer(); });
+  refreshGetApp();
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+  var _rs = renderStatic; renderStatic = function () { _rs(); if (!$("#install").classList.contains("hidden")) instText(); };
 
   fetch("/api/stock", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !Array.isArray(j.out)) return;

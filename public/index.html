@@ -10,6 +10,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#6E1A14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Maleda">
 <link rel="preload" as="image" href="img/platter.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,6 +96,7 @@
     <a class="btn btn-sun" id="waLink" target="_blank" rel="noopener">WhatsApp</a>
     <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=B-Arcade+Mall+Kilimani+Nairobi" target="_blank" rel="noopener" data-t="map"></a>
   </div>
+  <button class="btn btn-ghost get-app hidden" id="getApp" data-t="getApp"></button>
   <p class="small">WhatsApp / M-Pesa: <b id="phoneFoot"></b></p>
   <img class="foot-logo" src="img/symbol-dark.svg" alt="">
 </section>
@@ -131,6 +136,14 @@
   <div class="field"><label for="notes" data-t="notes"></label><textarea id="notes" rows="2" data-tp="notesPh"></textarea></div>
   <p class="err hidden" id="err"></p>
   <button class="send" id="send"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="send"></span></button>
+</div>
+<div class="install hidden" id="install" role="dialog" aria-labelledby="instTitle">
+  <img src="icon-192.png" alt="" width="56" height="56">
+  <div class="inst-body">
+    <b id="instTitle" data-t="instTitle"></b>
+    <p id="instText"></p>
+    <div class="inst-btns"><button class="inst-yes" id="instYes" data-t="instBtn"></button><button class="inst-no" id="instNo" data-t="instLater"></button></div>
+  </div>
 </div>
 <div class="toast" id="toast"></div>
 

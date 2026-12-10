@@ -205,3 +205,17 @@ legend{font-weight:800;margin-bottom:8px}
 .empty{text-align:center;color:var(--muted);padding:24px 0}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(10px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:700;z-index:50;opacity:0;transition:all .25s;pointer-events:none}
 .toast.show{opacity:1;transform:translateX(-50%)}
+
+/* INSTALL CARD */
+.install{position:fixed;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:45;max-width:520px;margin:0 auto;display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:3px solid var(--maroon);border-radius:24px;padding:14px;box-shadow:0 6px 0 var(--maroon),0 18px 40px rgba(74,15,11,.35);animation:up .35s cubic-bezier(.2,.9,.3,1)}
+.install img{border-radius:14px;flex:none}
+.inst-body{flex:1;min-width:0}
+.inst-body > b{font:900 18px/1.15 var(--slab);color:var(--maroon);text-transform:uppercase;display:block}
+.inst-body p{margin:4px 0 10px;font-size:14px;color:var(--ink)}
+.inst-body p b{font-weight:800;color:var(--maroon)}
+.inst-btns{display:flex;gap:8px}
+.inst-yes{border:0;background:var(--maroon);color:var(--mustard);font-weight:900;font-size:13px;text-transform:uppercase;padding:10px 16px;border-radius:999px}
+.inst-no{border:0;background:var(--line);color:var(--maroon);font-weight:800;font-size:13px;padding:10px 14px;border-radius:999px}
+.ios-share{display:inline-block;width:18px;height:18px;vertical-align:-3px;background:var(--maroon);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l4 4h-3v9h-2V6H8l4-4zM5 10h3v2H6v8h12v-8h-2v-2h3a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l4 4h-3v9h-2V6H8l4-4zM5 10h3v2H6v8h12v-8h-2v-2h3a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V11a1 1 0 011-1z'/%3E%3C/svg%3E") center/contain no-repeat}
+.get-app{margin:4px auto 8px;cursor:pointer;background:none}
+.get-app:after{content:none}
