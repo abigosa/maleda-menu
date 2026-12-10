@@ -2,7 +2,8 @@
   "use strict";
   var M = window.MALEDA;
   var T = {
-    en: { location: "Kilimani · B-Arcade Mall", table: "Table", takeawayPill: "Takeaway & delivery", viewOrder: "View order", yourOrder: "Your order",
+    en: { h1: "Taste", h2: "Ethiopia", h3: "at Maleda", lead: "Real Ethiopian food, made fresh every morning in Kilimani. Order from your table in three taps.", s1: "Pick your dishes", s2: "Send the order on WhatsApp", s3: "Pay cash or M-Pesa", cta: "See the menu", picksEyebrow: "Chef's picks", picksTitle: "House favourites", cravEyebrow: "Categories", cravTitle: "What are you craving?", menuEyebrow: "Full menu", menuTitle: "Pick your plate", visitTitle: "Come say selam", map: "Open map", items: "items", sticker: "ORDER ON WHATSAPP • SCAN • EAT • ",
+      location: "Kilimani · B-Arcade Mall", table: "Table", takeawayPill: "Takeaway & delivery", viewOrder: "View order", yourOrder: "Your order",
       total: "Total", howGet: "How would you like it?", dine: "Dine-in", takeaway: "Takeaway", delivery: "Delivery", tableNo: "Table number",
       name: "Your name", phone: "Phone number", address: "Delivery address", addressPh: "Building, street, apartment, landmark",
       deliveryFee: "We'll confirm the <b>delivery fee</b> and time on WhatsApp.", payment: "Payment", cash: "Cash at counter",
@@ -12,7 +13,8 @@
       empty: "Your order is empty.", added: "Added", needType: "Please choose dine-in, takeaway or delivery.", needTable: "Please enter your table number.",
       needName: "Please enter your name.", needPhone: "Please enter your phone number.", needAddr: "Please enter your delivery address.",
       needPay: "Please choose how you'll pay.", footer: "Maleda Ethiopian Café · Kilimani, B-Arcade Mall, Nairobi", sent: "Opening WhatsApp…" },
-    sw: { location: "Kilimani · B-Arcade Mall", table: "Meza", takeawayPill: "Chukua & usafirishaji", viewOrder: "Angalia oda", yourOrder: "Oda yako",
+    sw: { h1: "Onja", h2: "Ethiopia", h3: "kwa Maleda", lead: "Chakula halisi cha Kiethiopia, kinapikwa kila asubuhi Kilimani. Agiza ukiwa mezani kwa hatua tatu.", s1: "Chagua vyakula", s2: "Tuma oda kwa WhatsApp", s3: "Lipa taslimu au M-Pesa", cta: "Ona menyu", picksEyebrow: "Chaguo la mpishi", picksTitle: "Vipendwa vyetu", cravEyebrow: "Aina", cravTitle: "Unatamani nini?", menuEyebrow: "Menyu kamili", menuTitle: "Chagua sahani", visitTitle: "Karibu Maleda", map: "Fungua ramani", items: "vyakula", sticker: "AGIZA KWA WHATSAPP • SKANI • KULA • ",
+      location: "Kilimani · B-Arcade Mall", table: "Meza", takeawayPill: "Chukua & usafirishaji", viewOrder: "Angalia oda", yourOrder: "Oda yako",
       total: "Jumla", howGet: "Ungependa vipi?", dine: "Kula hapa", takeaway: "Chukua", delivery: "Letewa", tableNo: "Namba ya meza",
       name: "Jina lako", phone: "Namba ya simu", address: "Anwani ya kuletewa", addressPh: "Jengo, barabara, nyumba, alama",
       deliveryFee: "Tutathibitisha <b>gharama ya usafirishaji</b> na muda kwenye WhatsApp.", payment: "Malipo", cash: "Taslimu kaunta",
@@ -22,7 +24,8 @@
       empty: "Oda yako haina kitu.", added: "Imeongezwa", needType: "Tafadhali chagua kula hapa, chukua au letewa.", needTable: "Tafadhali weka namba ya meza.",
       needName: "Tafadhali weka jina lako.", needPhone: "Tafadhali weka namba ya simu.", needAddr: "Tafadhali weka anwani.",
       needPay: "Tafadhali chagua njia ya malipo.", footer: "Maleda Ethiopian Café · Kilimani, B-Arcade Mall, Nairobi", sent: "Inafungua WhatsApp…" },
-    am: { location: "ኪሊማኒ · ቢ-አርኬድ ሞል", table: "ጠረጴዛ", takeawayPill: "ይዞ መሄድ እና ማድረስ", viewOrder: "ትዕዛዝ ይመልከቱ", yourOrder: "የእርስዎ ትዕዛዝ",
+    am: { h1: "የኢትዮጵያ", h2: "ጣዕም", h3: "በማለዳ", lead: "በየማለዳው በኪሊማኒ ትኩስ የሚዘጋጅ እውነተኛ የኢትዮጵያ ምግብ። ከጠረጴዛዎ በሶስት ንክኪ ይዘዙ።", s1: "ምግብዎን ይምረጡ", s2: "ትዕዛዙን በዋትስአፕ ይላኩ", s3: "በጥሬ ገንዘብ ወይም በኤም-ፔሳ ይክፈሉ", cta: "ሜኑውን ይመልከቱ", picksEyebrow: "የሼፍ ምርጫ", picksTitle: "ተወዳጆቻችን", cravEyebrow: "ምድቦች", cravTitle: "ምን ይፈልጋሉ?", menuEyebrow: "ሙሉ ሜኑ", menuTitle: "ሳህንዎን ይምረጡ", visitTitle: "እንኳን ደህና መጡ", map: "ካርታ ይክፈቱ", items: "ምግቦች", sticker: "ORDER ON WHATSAPP • ማለዳ • ",
+      location: "ኪሊማኒ · ቢ-አርኬድ ሞል", table: "ጠረጴዛ", takeawayPill: "ይዞ መሄድ እና ማድረስ", viewOrder: "ትዕዛዝ ይመልከቱ", yourOrder: "የእርስዎ ትዕዛዝ",
       total: "ጠቅላላ", howGet: "እንዴት ይፈልጋሉ?", dine: "እዚሁ", takeaway: "ይዞ መሄድ", delivery: "ማድረስ", tableNo: "የጠረጴዛ ቁጥር",
       name: "ስምዎ", phone: "ስልክ ቁጥር", address: "የማድረሻ አድራሻ", addressPh: "ህንፃ፣ መንገድ፣ ቤት ቁጥር፣ ምልክት",
       deliveryFee: "<b>የማድረሻ ክፍያ</b> እና ሰዓት በዋትስአፕ እናረጋግጣለን።", payment: "ክፍያ", cash: "በካውንተር ጥሬ ገንዘብ",
@@ -43,18 +46,21 @@
     get: function (k, d) { try { var v = localStorage.getItem("maleda." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem("maleda." + k, JSON.stringify(v)); } catch (e) {} }
   };
-  var lang = store.get("lang", "en");
-  if (!T[lang]) lang = "en";
+  var lang = store.get("lang", "en"); if (!T[lang]) lang = "en";
   var cart = store.get("cart", {});
-  var soldOut = {};
-  var byId = {};
-  M.categories.forEach(function (c) { c.items.forEach(function (it) { byId[it.id] = it; }); });
+  var soldOut = {}, openId = null;
+  var byId = {}, catOf = {};
+  M.categories.forEach(function (c) { c.items.forEach(function (it) { byId[it.id] = it; catOf[it.id] = c; }); });
   Object.keys(cart).forEach(function (id) { if (!byId[id] || cart[id] < 1) delete cart[id]; });
+  var CRAVE_IMG = { breakfast: "img/ful.webp", lunch: "img/doro-wet.webp", fasting: "leaf", drinks: "img/symbol-dark.svg" };
+  var LEAF = '<svg viewBox="0 0 64 64" width="58" height="58" aria-hidden="true"><path d="M50 10C24 10 12 26 14 50c22 2 38-10 36-40z" fill="#A9C98B"/><path d="M14 50C26 36 34 28 44 18" stroke="#1F5A43" stroke-width="4" fill="none" stroke-linecap="round"/></svg>';
 
   function t(k) { return (T[lang] && T[lang][k]) || T.en[k] || k; }
   function ksh(n) { return "KSh " + n.toLocaleString("en-KE"); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function L(o) { return (o && (o[lang] || o.en)) || ""; }
+  function alt(it) { return lang === "am" ? it.name.en : it.name.am; }
+  function buzz() { if (navigator.vibrate) try { navigator.vibrate(12); } catch (e) {} }
 
   function renderStatic() {
     document.documentElement.lang = lang;
@@ -62,43 +68,74 @@
     $$("[data-t]").forEach(function (el) { el.innerHTML = t(el.getAttribute("data-t")); });
     $$("[data-tp]").forEach(function (el) { el.placeholder = t(el.getAttribute("data-tp")); });
     $$(".langs button").forEach(function (b) { b.classList.toggle("on", b.dataset.lang === lang); });
+    $(".hero-title").setAttribute("aria-label", t("h1") + " " + t("h2") + " " + t("h3"));
     $("#tablePill").textContent = mode === "dine" ? t("table") + " " + tableParam : t("takeawayPill");
+    $("#stickerText").textContent = t("sticker");
     $("#phoneFoot").textContent = M.phoneDisplay;
+    $("#waLink").href = "https://wa.me/" + M.phone;
+    var words = []; M.categories.forEach(function (c) { c.items.forEach(function (it) { if (it.img || c.id === "lunch") words.push(L(it.name)); }); });
+    var row = words.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join("");
+    $("#ticker").innerHTML = row + row;
   }
 
-  function qtyControl(id) {
+  function control(id, big) {
+    if (soldOut[id]) return '<span class="soldout">' + esc(t("out")) + "</span>";
     var q = cart[id] || 0;
-    if (soldOut[id]) return '<span class="badge-out">' + esc(t("out")) + "</span>";
-    if (!q) return '<button class="add" data-add="' + id + '">+ ' + esc(t("add")) + "</button>";
-    return '<span class="qty"><button data-dec="' + id + '" aria-label="−">−</button><span>' + q + '</span><button data-add="' + id + '" aria-label="+">+</button></span>';
+    if (big) {
+      if (!q) return '<button class="add" data-add="' + id + '">+ ' + esc(t("add")) + "</button>";
+      return '<span class="qty"><button data-dec="' + id + '" aria-label="−">−</button><span>' + q + '</span><button data-add="' + id + '" aria-label="+">+</button></span>';
+    }
+    return q ? '<span class="mini-q">×' + q + "</span>" : '<button class="mini-add" data-add="' + id + '" aria-label="' + esc(t("add")) + '">+</button>';
+  }
+
+  function renderPicks() {
+    var html = "", n = 0;
+    M.categories.forEach(function (c) { c.items.forEach(function (it) {
+      if (!it.img) return; n++;
+      html += '<article class="card" data-open="' + it.id + '"><div class="ph"><span class="tag">' + esc(L(c.name)) + '</span><img src="' + it.img + '" alt="' + esc(it.name.en) + '" loading="lazy"></div>' +
+        "<h3>" + esc(L(it.name)) + '</h3><p class="alt">' + esc(alt(it)) + '</p><div class="row"><span class="price">' + ksh(it.price) + '</span><span class="c-ctl" data-ctl="' + it.id + '">' + control(it.id, true) + "</span></div></article>";
+    }); });
+    $("#picks").innerHTML = html;
+    var d = ""; for (var i = 0; i < n; i++) d += "<i" + (i ? "" : ' class="on"') + "></i>";
+    $("#picksDots").innerHTML = d;
+  }
+
+  function renderCrave() {
+    $("#crave").innerHTML = M.categories.map(function (c) {
+      var im = CRAVE_IMG[c.id], inner = im === "leaf" ? LEAF : '<img src="' + im + '" alt=""' + (im.indexOf(".svg") > 0 ? ' class="sym"' : "") + ">";
+      return '<button class="crave" data-jump="' + c.id + '"><span class="c"' + (im === "leaf" ? ' style="background:#1F5A43"' : "") + ">" + inner + "</span><b>" + esc(L(c.name)) + "</b><small>" + c.items.length + " " + esc(t("items")) + "</small></button>";
+    }).join("");
   }
 
   function renderMenu() {
-    var nav = "", html = "";
+    $("#tabs").innerHTML = M.categories.map(function (c) { return '<a href="#c-' + c.id + '" data-cat="' + c.id + '">' + esc(L(c.name)) + "</a>"; }).join("");
+    var html = "";
     M.categories.forEach(function (c) {
-      nav += '<a href="#c-' + c.id + '" data-cat="' + c.id + '">' + esc(L(c.name)) + "</a>";
-      html += '<section class="cat" id="c-' + c.id + '"><h2>' + esc(L(c.name)) + "</h2>";
-      c.items.forEach(function (it) {
-        var alt = lang === "am" ? it.name.en : it.name.am;
-        html += '<article class="item' + (it.img ? " feat" : "") + (soldOut[it.id] ? " out" : "") + '">' +
-          (it.img ? '<div class="ph" style="background-image:url(' + it.img + ')" role="img" aria-label="' + esc(it.name.en) + '"></div>' : "") +
-          '<div class="body"><h3>' + esc(L(it.name)) + '</h3><p class="alt">' + esc(alt) + "</p>" +
-          (it.desc ? '<p class="desc">' + esc(L(it.desc)) + "</p>" : "") +
-          '<div class="row"><span class="price">' + ksh(it.price) + '</span><span id="q-' + it.id + '">' + qtyControl(it.id) + "</span></div></div></article>";
+      html += '<div class="cat" id="c-' + c.id + '"><div class="cat-h"><h3>' + esc(L(c.name)) + "</h3><span>" + c.items.length + " " + esc(t("items")) + "</span></div>";
+      c.items.forEach(function (it, i) {
+        var open = openId === it.id;
+        html += '<div class="dish' + (open ? " open" : "") + (soldOut[it.id] ? " out" : "") + '" id="d-' + it.id + '">' +
+          '<div class="dish-top" data-toggle="' + it.id + '" role="button" tabindex="0" aria-expanded="' + open + '"><span class="num">' + String(i + 1).padStart(2, "0") + "</span>" +
+          '<span class="dname"><strong>' + esc(L(it.name)) + "</strong><em>" + esc(alt(it)) + '</em></span><span class="dprice">' + ksh(it.price) + '</span><span data-ctl-mini="' + it.id + '">' + control(it.id, false) + "</span></div>" +
+          '<div class="dish-body"><div><div class="dish-inner">' + (it.img ? '<img src="' + it.img + '" alt="" loading="lazy">' : "") + "<span>" + esc(L(it.desc) || "") + '</span></div><div class="ctl" data-ctl="' + it.id + '">' + control(it.id, true) + "</div></div></div></div>";
       });
-      html += "</section>";
+      html += "</div>";
     });
-    $("#catNav").innerHTML = nav;
-    $("#menu").innerHTML = html;
+    $("#menuList").innerHTML = html;
     spy();
   }
 
   function count() { return Object.keys(cart).reduce(function (s, k) { return s + cart[k]; }, 0); }
   function total() { return Object.keys(cart).reduce(function (s, k) { return s + cart[k] * byId[k].price; }, 0); }
 
+  function refreshControls() {
+    $$("[data-ctl]").forEach(function (el) { el.innerHTML = control(el.getAttribute("data-ctl"), true); });
+    $$("[data-ctl-mini]").forEach(function (el) { el.innerHTML = control(el.getAttribute("data-ctl-mini"), false); });
+  }
+
   function renderCart() {
     store.set("cart", cart);
-    Object.keys(byId).forEach(function (id) { var el = document.getElementById("q-" + id); if (el) el.innerHTML = qtyControl(id); });
+    refreshControls();
     var n = count();
     $("#bar").classList.toggle("hidden", n === 0 || !$("#sheet").classList.contains("hidden"));
     $("#barCount").textContent = n;
@@ -115,7 +152,6 @@
   }
 
   function val(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ""; }
-
   function renderForm() {
     var type = val("type"), pay = val("pay");
     $("#f-table").classList.toggle("hidden", type !== "dine");
@@ -131,6 +167,16 @@
 
   function toast(msg) { var el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(function () { el.classList.remove("show"); }, 1200); }
 
+  function fly(from) {
+    var bar = $("#bar button"); if (!from || !bar || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var a = from.getBoundingClientRect(), b = bar.getBoundingClientRect();
+    var dot = document.createElement("div"); dot.className = "fly";
+    dot.style.left = a.left + a.width / 2 - 10 + "px"; dot.style.top = a.top + a.height / 2 - 10 + "px";
+    document.body.appendChild(dot);
+    requestAnimationFrame(function () { dot.style.transform = "translate(" + (b.left + 40 - a.left - a.width / 2) + "px," + (b.top + b.height / 2 - a.top - a.height / 2) + "px) scale(.6)"; dot.style.opacity = ".2"; });
+    setTimeout(function () { dot.remove(); var br = $("#bar"); br.classList.remove("bump"); void br.offsetWidth; br.classList.add("bump"); }, 600);
+  }
+
   function openSheet(open) {
     $("#sheet").classList.toggle("hidden", !open);
     $("#sheetBg").classList.toggle("hidden", !open);
@@ -138,7 +184,7 @@
     renderCart();
   }
 
-  function fail(k, el) { var e = $("#err"); e.textContent = t(k); e.classList.remove("hidden"); if (el) el.focus(); return false; }
+  function fail(k, el) { var e = $("#err"); e.textContent = t(k); e.classList.remove("hidden"); if (el) el.focus(); else e.scrollIntoView({ block: "center" }); return false; }
 
   function send() {
     if (!count()) return fail("empty");
@@ -170,45 +216,83 @@
     window.location.href = url;
   }
 
+  var io;
   function spy() {
-    var links = $$("#catNav a");
     if (!("IntersectionObserver" in window)) return;
-    var io = new IntersectionObserver(function (es) {
+    if (io) io.disconnect();
+    var links = $$("#tabs a");
+    io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (e.isIntersecting) {
-          var id = e.target.id.slice(2);
-          links.forEach(function (a) { a.classList.toggle("on", a.dataset.cat === id); if (a.dataset.cat === id) a.scrollIntoView({ inline: "center", block: "nearest" }); });
-        }
+        if (!e.isIntersecting) return;
+        var id = e.target.id.slice(2);
+        links.forEach(function (a) {
+          var on = a.dataset.cat === id; a.classList.toggle("on", on);
+          if (on) { var tb = $("#tabs"); tb.scrollTo({ left: a.offsetLeft - tb.clientWidth / 2 + a.clientWidth / 2, behavior: "smooth" }); }
+        });
       });
-    }, { rootMargin: "-130px 0px -60% 0px" });
-    $$("section.cat").forEach(function (s) { io.observe(s); });
+    }, { rootMargin: "-80px 0px -65% 0px" });
+    $$(".cat").forEach(function (s) { io.observe(s); });
+  }
+
+  function reveal() {
+    var els = $$(".reveal");
+    if (!("IntersectionObserver" in window)) { els.forEach(function (e) { e.classList.add("in"); }); return; }
+    var r = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); r.unobserve(e.target); } }); }, { threshold: 0.15 });
+    els.forEach(function (e) { r.observe(e); });
+  }
+
+  function toggle(id) {
+    var prev = openId; openId = openId === id ? null : id;
+    if (prev) { var p = document.getElementById("d-" + prev); if (p) { p.classList.remove("open"); p.firstChild.setAttribute("aria-expanded", "false"); } }
+    if (openId) { var n = document.getElementById("d-" + openId); n.classList.add("open"); n.firstChild.setAttribute("aria-expanded", "true"); }
+  }
+
+  function addItem(id, el) {
+    if (soldOut[id]) return;
+    var first = !cart[id];
+    cart[id] = (cart[id] || 0) + 1; buzz();
+    var wasHidden = $("#bar").classList.contains("hidden");
+    renderCart();
+    if ($("#sheet").classList.contains("hidden")) { if (!wasHidden) fly(el); if (first) toast(t("added")); }
   }
 
   document.addEventListener("click", function (e) {
     var a = e.target.closest("[data-add]"), d = e.target.closest("[data-dec]"), lb = e.target.closest("[data-lang]");
-    if (a) { var id = a.dataset.add; if (soldOut[id]) return; var first = !cart[id]; cart[id] = (cart[id] || 0) + 1; renderCart(); if (first && $("#sheet").classList.contains("hidden")) toast(t("added")); }
-    else if (d) { var id2 = d.dataset.dec; cart[id2] = (cart[id2] || 0) - 1; if (cart[id2] <= 0) delete cart[id2]; renderCart(); }
-    else if (lb) { lang = lb.dataset.lang; store.set("lang", lang); renderStatic(); renderMenu(); renderCart(); }
+    var tg = e.target.closest("[data-toggle]"), jp = e.target.closest("[data-jump]"), op = e.target.closest("[data-open]");
+    if (a) { addItem(a.dataset.add, a); return; }
+    if (d) { var id2 = d.dataset.dec; cart[id2] = (cart[id2] || 0) - 1; if (cart[id2] <= 0) delete cart[id2]; buzz(); renderCart(); return; }
+    if (lb) { lang = lb.dataset.lang; store.set("lang", lang); renderAll(); return; }
+    if (tg) { toggle(tg.dataset.toggle); return; }
+    if (jp) { document.getElementById("c-" + jp.dataset.jump).scrollIntoView({ behavior: "smooth" }); return; }
+    if (op && !e.target.closest(".row")) { var oid = op.dataset.open; if (openId !== oid) toggle(oid); document.getElementById("d-" + oid).scrollIntoView({ behavior: "smooth", block: "center" }); }
   });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") openSheet(false);
+    var tg = e.target.closest && e.target.closest("[data-toggle]");
+    if (tg && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(tg.dataset.toggle); }
+  });
+  $("#picks").addEventListener("scroll", function () {
+    var c = $("#picks"), cards = c.children; if (!cards.length) return;
+    var w = cards[0].offsetWidth + 14, i = Math.round(c.scrollLeft / w);
+    $$("#picksDots i").forEach(function (dot, k) { dot.classList.toggle("on", k === Math.min(i, cards.length - 1)); });
+  }, { passive: true });
   $("#openCart").addEventListener("click", function () { openSheet(true); });
   $("#closeCart").addEventListener("click", function () { openSheet(false); });
   $("#sheetBg").addEventListener("click", function () { openSheet(false); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") openSheet(false); });
   $$('input[name="type"], input[name="pay"]').forEach(function (r) { r.addEventListener("change", renderForm); });
   $("#send").addEventListener("click", send);
 
-  // prefill
   var c = store.get("customer", {});
   $("#name").value = c.name || ""; $("#phone").value = c.phone || ""; $("#addr").value = c.addr || "";
   if (mode) { var r = document.querySelector('input[name="type"][value="' + mode + '"]'); if (r) r.checked = true; }
   if (mode === "dine") $("#table").value = tableParam;
 
-  renderStatic(); renderMenu(); renderCart();
+  function renderAll() { renderStatic(); renderPicks(); renderCrave(); renderMenu(); renderCart(); }
+  renderAll(); reveal();
 
-  // sold-out list from the admin page (Cloudflare Pages Function). Fails quietly when offline or not set up.
   fetch("/api/stock", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !Array.isArray(j.out)) return;
     soldOut = {}; j.out.forEach(function (id) { soldOut[id] = true; });
-    renderMenu(); renderCart();
+    renderMenu(); renderPicks(); renderCart();
   }).catch(function () {});
 })();
