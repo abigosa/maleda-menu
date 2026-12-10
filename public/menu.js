@@ -52,7 +52,9 @@ window.MALEDA = {
       { id: "shiro", price: 700, name: { en: "Shiro", sw: "Shiro", am: "ሽሮ" },
         desc: { en: "Smooth, spiced chickpea stew served with injera.", sw: "Mchuzi laini wa dengu wenye viungo, pamoja na injera.", am: "ከእንጀራ ጋር የሚቀርብ ሽሮ ወጥ።" } },
       { id: "yetsom-beyaynetu", price: 1000, name: { en: "Yetsom Beyaynetu", sw: "Mchanganyiko wa Mfungo", am: "የፆም በየአይነቱ" },
-        desc: { en: "A colourful platter of vegan stews and vegetables on injera.", sw: "Sahani ya michuzi na mboga mbalimbali bila nyama juu ya injera.", am: "በእንጀራ ላይ የሚቀርብ የተለያዩ የፆም ወጦች።" } }
+        desc: { en: "A colourful platter of vegan stews and vegetables on injera.", sw: "Sahani ya michuzi na mboga mbalimbali bila nyama juu ya injera.", am: "በእንጀራ ላይ የሚቀርብ የተለያዩ የፆም ወጦች።" } },
+      { id: "fasting-pasta", price: 700, name: { en: "Fasting Pasta", sw: "Pasta ya Mfungo", am: "የፆም ፓስታ" },
+        desc: { en: "Pasta in a spiced vegan tomato sauce.", sw: "Pasta kwa mchuzi wa nyanya wenye viungo, bila nyama.", am: "በቅመም የቲማቲም መረቅ የተሰራ የፆም ፓስታ።" } }
     ]},
     { id: "drinks", name: { en: "Drinks", sw: "Vinywaji", am: "መጠጦች" }, items: [
       { id: "tea", price: 100, name: { en: "Tea", sw: "Chai", am: "ሻይ" } },
