@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maleda Ethiopian Café · Menu</title>
+<meta name="description" content="Maleda Ethiopian Café, Kilimani B-Arcade Mall, Nairobi. Scan, order on WhatsApp, pay cash or M-Pesa.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6E1A14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6E1A14;--maroon-2:#561410;--mustard:#F2B33D;--cream:#FBF1DE;--ink:#2B1A17;--muted:#7A645E;--card:#fff;--line:#EADFCB;--ok:#1F7A3E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.45 Inter,"Noto Sans Ethiopic",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body.am{font-family:"Noto Sans Ethiopic",Inter,system-ui,sans-serif}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.hero{background:var(--maroon);color:var(--cream);position:relative;overflow:hidden}
+.hero-img{height:180px;background:url(img/hero.webp) center/cover;opacity:.9}
+.hero-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 0;gap:12px}
+.hero-top img{height:52px;width:auto}
+.langs{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:3px}
+.langs button{border:0;background:none;color:var(--cream);padding:6px 10px;border-radius:999px;font-size:13px;font-weight:600}
+.langs button.on{background:var(--mustard);color:var(--maroon)}
+.hero-info{padding:12px 16px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--mustard);color:var(--maroon);padding:5px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.pill.ghost{background:rgba(255,255,255,.12);color:var(--cream)}
+nav.cats{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:1px solid var(--line)}
+nav.cats .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav.cats .wrap::-webkit-scrollbar{display:none}
+nav.cats a{flex:none;text-decoration:none;color:var(--maroon);border:1.5px solid var(--maroon);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px}
+nav.cats a.on{background:var(--maroon);color:var(--cream)}
+section.cat h2{font:700 24px/1.2 "Roboto Slab","Noto Sans Ethiopic",serif;color:var(--maroon);margin:26px 0 12px}
+.item{display:flex;gap:12px;background:var(--card);border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 1px 0 var(--line)}
+.item.feat{flex-direction:column;padding:0;overflow:hidden}
+.item.feat .ph{width:100%;aspect-ratio:16/10;background:#ddd center/cover}
+.item.feat .body{padding:12px 14px 14px}
+.item .body{flex:1;min-width:0}
+.item h3{margin:0 0 2px;font-size:17px;font-weight:700}
+.item .alt{color:var(--muted);font-size:13px;margin:0 0 4px}
+.item p.desc{margin:0 0 8px;color:var(--muted);font-size:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:700;color:var(--maroon)}
+.add{border:0;background:var(--maroon);color:var(--cream);border-radius:999px;padding:8px 16px;font-weight:700}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--maroon);border-radius:999px;overflow:hidden}
+.qty button{border:0;background:none;color:var(--maroon);width:36px;height:34px;font-size:20px;font-weight:700}
+.qty span{min-width:24px;text-align:center;font-weight:700}
+.item.out{opacity:.55}
+.item.out .add{background:#999}
+.badge-out{display:inline-block;background:#E5DCD0;color:var(--muted);font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px}
+footer{padding:30px 16px 140px;text-align:center;color:var(--muted);font-size:13px}
+footer img{height:40px;margin-bottom:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--cream) 30%);pointer-events:none}
+.bar button{pointer-events:auto;width:100%;max-width:688px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;border:0;background:var(--maroon);color:var(--cream);padding:15px 20px;border-radius:16px;font-weight:700;font-size:16px;box-shadow:0 6px 20px rgba(110,26,20,.35)}
+.bar .count{background:var(--mustard);color:var(--maroon);border-radius:999px;padding:2px 10px;margin-right:8px}
+.hidden{display:none!important}
+.sheet-bg{position:fixed;inset:0;background:rgba(30,10,8,.5);z-index:30}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--cream);border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;padding:8px 16px calc(20px + env(safe-area-inset-bottom));max-width:720px;margin:0 auto}
+.grab{width:40px;height:5px;border-radius:9px;background:#D8CBB6;margin:6px auto 10px}
+.sheet h2{font:700 22px "Roboto Slab","Noto Sans Ethiopic",serif;color:var(--maroon);margin:4px 0 12px;display:flex;justify-content:space-between;align-items:center}
+.close{border:0;background:#EADFCB;border-radius:999px;width:34px;height:34px;font-size:18px;color:var(--maroon)}
+.line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.line .n{flex:1;font-weight:600}
+.line .s{font-size:13px;color:var(--muted);font-weight:400}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;color:var(--maroon);padding:14px 0}
+fieldset{border:0;padding:0;margin:14px 0}
+legend{font-weight:700;margin-bottom:8px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg.two{grid-template-columns:1fr 1fr}
+.seg label{display:block}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 6px;font-weight:600;font-size:14px}
+.seg input:checked+span{border-color:var(--maroon);background:var(--maroon);color:var(--cream)}
+.seg input:focus-visible+span{outline:2px solid var(--mustard)}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.field input,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;background:#fff}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--maroon)}
+.note{background:#fff;border-left:4px solid var(--mustard);border-radius:8px;padding:10px 12px;font-size:14px;margin:8px 0}
+.note b{color:var(--maroon)}
+.send{width:100%;border:0;background:#1FA855;color:#fff;font-weight:800;font-size:17px;padding:16px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px}
+.send:disabled{opacity:.5}
+.err{color:#B3261E;font-size:14px;margin:6px 0 0}
+.empty{text-align:center;color:var(--muted);padding:24px 0}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:40;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-top">
+    <img src="img/logo-dark.svg" alt="Maleda Ethiopian Café">
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="en">EN</button><button data-lang="sw">SW</button><button data-lang="am">አማ</button>
+    </div>
+  </div>
+  <div class="hero-info">
+    <span class="pill" id="tablePill"></span>
+    <span class="pill ghost" data-t="location"></span>
+  </div>
+  <div class="hero-img" role="img" aria-label="Ethiopian food platter"></div>
+</header>
+
+<nav class="cats"><div class="wrap" id="catNav"></div></nav>
+<main class="wrap" id="menu"></main>
+
+<footer>
+  <img src="img/symbol-dark.svg" alt="" style="filter:none;background:var(--maroon);border-radius:10px;padding:4px">
+  <div data-t="footer"></div>
+  <div>WhatsApp / M-Pesa: <b id="phoneFoot"></b></div>
+</footer>
+
+<div class="bar hidden" id="bar"><button id="openCart"><span><span class="count" id="barCount">0</span><span data-t="viewOrder"></span></span><span id="barTotal"></span></button></div>
+
+<div class="sheet-bg hidden" id="sheetBg"></div>
+<div class="sheet hidden" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="grab"></div>
+  <h2><span id="sheetTitle" data-t="yourOrder"></span><button class="close" id="closeCart" aria-label="Close">✕</button></h2>
+  <div id="lines"></div>
+  <div class="total"><span data-t="total"></span><span id="sheetTotal"></span></div>
+
+  <fieldset>
+    <legend data-t="howGet"></legend>
+    <div class="seg">
+      <label><input type="radio" name="type" value="dine"><span data-t="dine"></span></label>
+      <label><input type="radio" name="type" value="takeaway"><span data-t="takeaway"></span></label>
+      <label><input type="radio" name="type" value="delivery"><span data-t="delivery"></span></label>
+    </div>
+  </fieldset>
+
+  <div id="f-table" class="field"><label for="table" data-t="tableNo"></label><input id="table" inputmode="numeric" autocomplete="off"></div>
+  <div class="field"><label for="name" data-t="name"></label><input id="name" autocomplete="name"></div>
+  <div id="f-phone" class="field"><label for="phone" data-t="phone"></label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07xx xxx xxx"></div>
+  <div id="f-addr" class="field"><label for="addr" data-t="address"></label><textarea id="addr" rows="2" data-tp="addressPh"></textarea></div>
+  <div id="delNote" class="note" data-t="deliveryFee"></div>
+
+  <fieldset>
+    <legend data-t="payment"></legend>
+    <div class="seg two">
+      <label><input type="radio" name="pay" value="mpesa"><span>M-Pesa</span></label>
+      <label><input type="radio" name="pay" value="cash"><span data-t="cash"></span></label>
+    </div>
+  </fieldset>
+  <div id="mpesaNote" class="note"></div>
+
+  <div class="field"><label for="notes" data-t="notes"></label><textarea id="notes" rows="2" data-tp="notesPh"></textarea></div>
+  <p class="err hidden" id="err"></p>
+  <button class="send" id="send"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="send"></span></button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="menu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

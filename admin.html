@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Maleda · Sold-out switch</title><link rel="icon" href="/favicon.svg">
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif;background:#FBF1DE;color:#2B1A17}
+header{background:#6E1A14;color:#FBF1DE;padding:14px 16px;font-weight:700;font-size:18px}
+main{max-width:560px;margin:0 auto;padding:16px}
+h2{color:#6E1A14;font-size:18px;margin:20px 0 8px}
+.it{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.sw{position:relative;width:52px;height:30px;flex:none}.sw input{opacity:0;width:0;height:0}
+.sw span{position:absolute;inset:0;background:#1F7A3E;border-radius:99px;transition:.2s}
+.sw span:before{content:"";position:absolute;width:24px;height:24px;left:25px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.sw input:checked+span{background:#bbb}.sw input:checked+span:before{left:3px}
+.st{font-size:13px;color:#7A645E}
+input[type=password]{width:100%;padding:12px;border:1.5px solid #EADFCB;border-radius:12px;font:inherit}
+button{width:100%;margin-top:10px;padding:14px;border:0;border-radius:12px;background:#6E1A14;color:#FBF1DE;font:inherit;font-weight:700}
+#msg{margin-top:10px;font-weight:600}
+</style></head><body>
+<header>Maleda · Sold-out switch</header>
+<main>
+  <div id="login"><p>Enter the staff PIN to mark dishes as sold out.</p><input type="password" id="pin" inputmode="numeric" placeholder="PIN"><button id="go">Open</button><p id="lmsg"></p></div>
+  <div id="panel" hidden><p class="st">Green = available. Grey = sold out. Changes are saved instantly for every customer.</p><div id="list"></div><p id="msg"></p></div>
+</main>
+<script src="menu.js"></script>
+<script>
+var pin="",out={};
+function save(){var m=document.getElementById("msg");m.textContent="Saving…";
+ fetch("/api/stock",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({pin:pin,out:Object.keys(out)})})
+ .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error);m.textContent="Saved ✓";})}).catch(function(e){m.textContent="Not saved: "+e.message;});}
+function render(){var h="";MALEDA.categories.forEach(function(c){h+="<h2>"+c.name.en+"</h2>";c.items.forEach(function(it){
+ h+='<label class="it"><span>'+it.name.en+' <span class="st">'+it.name.am+'</span></span><span class="sw"><input type="checkbox" data-id="'+it.id+'"'+(out[it.id]?" checked":"")+'><span></span></span></label>';});});
+ var l=document.getElementById("list");l.innerHTML=h;
+ l.querySelectorAll("input").forEach(function(i){i.onchange=function(){if(i.checked)out[i.dataset.id]=1;else delete out[i.dataset.id];save();};});}
+document.getElementById("go").onclick=function(){pin=document.getElementById("pin").value.trim();
+ // verify PIN by re-saving the current list
+ fetch("/api/stock",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){out={};(j.out||[]).forEach(function(id){out[id]=1});
+  return fetch("/api/stock",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({pin:pin,out:Object.keys(out)})});})
+ .then(function(r){if(r.status===401)throw new Error("Wrong PIN");if(!r.ok)throw new Error("Not set up yet");
+  document.getElementById("login").hidden=true;document.getElementById("panel").hidden=false;render();})
+ .catch(function(e){document.getElementById("lmsg").textContent=e.message;});};
+</script></body></html>
